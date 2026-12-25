@@ -14,7 +14,7 @@ Five teams each built a different enterprise network on real Cisco gear, then jo
 
 ![Project Lattice WAN topology](docs/diagrams/wan.svg)
 
-🗺️ **Interactive diagrams in Lucid:** [open in Lucidchart](https://lucid.app/lucidchart/4fc43e55-b3e2-4277-8d85-cc5ec4974fb5/edit?invitationId=inv_06b8ca11-34cf-4d9f-824b-d0d5e78f0b8f) (WAN, hub and all four teams, one page each)
+🗺️ **Interactive diagrams in Lucid:** [open in Lucidchart](https://lucid.app/lucidchart/4fc43e55-b3e2-4277-8d85-cc5ec4974fb5/edit?invitationId=inv_8be9fc1c-a10f-4ee9-9d45-d466e2e3bf8c) (view only; WAN, hub and all four teams, one page each)
 
 Solid lines are links whose addresses match on both ends in the final saves. The dashed Team 2 link is the hub's port for Team 2, which doesn't match Team 2's final firewall save (see known issue T2-2). The hub's four switches are a full mesh, drawn in detail on the [hub page](hub/README.md).
 
